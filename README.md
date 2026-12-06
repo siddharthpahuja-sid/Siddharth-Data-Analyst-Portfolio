@@ -64,6 +64,7 @@ Coming Soon
 
 ## Contact
 
-- LinkedIn: Add your LinkedIn profile link
-- Email: Add your professional email address
+- LinkedIn: [Linkedin](https://www.linkedin.com/in/siddharth-pahuja-4564972b0/)
+- Email: Siddharthpahuja56@gmail.com
 - GitHub: This portfolio
+- phone number : 8799632036
