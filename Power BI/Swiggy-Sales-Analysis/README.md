@@ -3,14 +3,14 @@
 
 ## Dashboard Preview
 
-### 1. City overivew
-![City Overview](swiggy-dashboard-city-overview.png)
-
-### 2. Overview
+### 1. Overview
 ![Sales Overview](swiggy-dashboard-overview.png)
 
-### 3. User performance
+### 2. User performance
 ![Customer Analysis](swiggy-dashboard-user-performance.png)
+
+### 3. City overivew
+![City Overview](swiggy-dashboard-city-overview.png)
 
 ---
 
