@@ -7,7 +7,7 @@
 ![Sales Overview](swiggy-dashboard-overview.png)
 
 ### 2. User performance
-![Customer Analysis](swiggy-dashboard-user-performance.png)
+![Customer Analysis](swiggy-dashboard-user-perfomance.png)
 
 ### 3. City overivew
 ![City Overview](swiggy-dashboard-city-overview.png)
