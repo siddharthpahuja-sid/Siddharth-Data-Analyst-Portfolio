@@ -11,7 +11,7 @@ An interactive Power BI dashboard developed to analyze mobile sales performance 
 
 ## Dashboard Preview
 
-Dashboard screenshots will be added here.
+![Mobile Sales Dashboard](mobile-sales-dashboard.png)
 
 ## Key Insights
 
