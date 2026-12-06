@@ -3,13 +3,13 @@
 
 ## Dashboard Preview
 
-### 1. City & Sales Overview
+### 1. City overivew
 ![City Overview](swiggy-dashboard-city-overview.png)
 
-### 2. Sales & Food Category Analysis
+### 2. Overview
 ![Sales Overview](swiggy-dashboard-overview.png)
 
-### 3. Customer Analysis
+### 3. User performance
 ![Customer Analysis](swiggy-dashboard-user-performance.png)
 
 ---
