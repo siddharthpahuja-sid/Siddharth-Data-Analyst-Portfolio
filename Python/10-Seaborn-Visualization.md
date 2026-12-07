@@ -95,15 +95,31 @@ plt.show()
 A box plot displays the distribution of numerical data and helps identify potential outliers.
 
 ```python
-sns.boxplot(data=df, x="Department", y="Salary")
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
 
-plt.title("Salary Distribution by Department")
+data = {
+    "Department": ["IT", "HR", "Sales", "IT", "HR", "Sales"]
+}
+
+df = pd.DataFrame(data)
+
+plt.figure(figsize=(8, 5))
+
+sns.countplot(data=df, x="Department")
+
+plt.title("Employee Count by Department")
+plt.xlabel("Department")
+plt.ylabel("Number of Employees")
+
+plt.savefig("seaborn-count-plot.png", bbox_inches="tight")
 plt.show()
 ```
 
 **Visualization:**
 
-Salary distribution across departments.
+![Salary Distribution by Department](seaborn-box-plot.png)
 
 ## 6. Heatmap
 
