@@ -20,11 +20,11 @@ cities = ["Ahmedabad", "Mumbai", "Delhi", "Pune"]
 sales = [50000, 70000, 60000, 40000]
 
 plt.bar(cities, sales)
-
 plt.title("City Wise Sales")
 plt.xlabel("Cities")
 plt.ylabel("Sales")
 
+plt.savefig("city-sales-chart.png", bbox_inches="tight")
 plt.show()
 ```
 
@@ -39,8 +39,10 @@ A line chart is used to show trends over time.
 ```python
 import matplotlib.pyplot as plt
 
-months = ["Jan", "Feb", "Mar", "Apr"]
-sales = [20000, 30000, 25000, 40000]
+months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
+sales = [20000, 30000, 25000, 40000, 35000, 50000]
+
+plt.figure(figsize=(8, 5))
 
 plt.plot(months, sales, marker="o")
 
@@ -48,6 +50,8 @@ plt.title("Monthly Sales Trend")
 plt.xlabel("Months")
 plt.ylabel("Sales")
 
+plt.grid(True)
+plt.savefig("monthly-sales-line-chart.png", bbox_inches="tight")
 plt.show()
 ```
 
@@ -62,19 +66,26 @@ A pie chart shows the percentage distribution of categories.
 ```python
 import matplotlib.pyplot as plt
 
-products = ["Laptop", "Mobile", "Tablet"]
-sales = [50, 30, 20]
+products = ["Laptop", "Mobile", "Tablet", "Accessories"]
+sales = [40, 30, 20, 10]
 
-plt.pie(sales, labels=products, autopct="%1.1f%%")
+plt.figure(figsize=(7, 7))
+
+plt.pie(
+    sales,
+    labels=products,
+    autopct="%1.1f%%",
+    startangle=90
+)
 
 plt.title("Product Sales Distribution")
 
+plt.savefig("product-sales-pie-chart.png", bbox_inches="tight")
 plt.show()
 ```
 
 **Visualization:**
-
-A pie chart showing the percentage share of each product.
+![Product Sales Distribution](product-sales-pie-chart.png)
 
 ## 5. Histogram
 
@@ -96,7 +107,7 @@ plt.show()
 
 **Visualization:**
 
-A histogram showing how age values are distributed.
+
 
 ## Summary
 
