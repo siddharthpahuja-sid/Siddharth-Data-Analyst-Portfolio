@@ -70,13 +70,7 @@ FROM Employees;
 
 **Output:**
 
-| EmployeeName | Salary |
-|---|---:|
-| Rahul | 40000 |
-| Amit | 30000 |
-| Priya | 35000 |
-| Neha | 50000 |
-| Karan | 45000 |
+![Select Specific Columns](select-specific-columns.png)
 
 ## 7. Using DISTINCT
 
