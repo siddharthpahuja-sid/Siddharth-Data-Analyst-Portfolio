@@ -30,7 +30,7 @@ plt.show()
 
 **Visualization:**
 
-A bar chart displaying sales for four cities.
+![City Wise Sales](city-sales-chart.png)
 
 ## 3. Line Chart
 
