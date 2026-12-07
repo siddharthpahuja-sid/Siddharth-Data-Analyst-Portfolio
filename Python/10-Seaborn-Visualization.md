@@ -131,27 +131,28 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 data = {
-    "Department": ["IT", "HR", "Sales", "IT", "HR", "Sales"],
-    "Salary": [40000, 30000, 35000, 50000, 32000, 45000]
+    "Salary": [40000, 30000, 35000, 50000, 32000, 45000],
+    "Age": [25, 30, 28, 27, 32, 29],
+    "Experience": [2, 5, 3, 4, 6, 5]
 }
 
 df = pd.DataFrame(data)
 
-plt.figure(figsize=(8, 5))
+correlation = df.corr()
 
-sns.boxplot(data=df, x="Department", y="Salary")
+plt.figure(figsize=(7, 5))
 
-plt.title("Salary Distribution by Department")
-plt.xlabel("Department")
-plt.ylabel("Salary")
+sns.heatmap(correlation, annot=True, cmap="coolwarm", fmt=".2f")
 
-plt.savefig("seaborn-box-plot.png", bbox_inches="tight")
+plt.title("Employee Data Correlation Heatmap")
+
+plt.savefig("seaborn-heatmap.png", bbox_inches="tight")
 plt.show()
 ```
 
 **Visualization:**
 
-![Salary Distribution by Department](seaborn-box-plot.png)
+![Employee Data Correlation Heatmap](seaborn-heatmap.png)
 
 ## Summary
 
