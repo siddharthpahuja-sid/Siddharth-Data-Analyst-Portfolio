@@ -14,7 +14,7 @@ FROM Employees;
 
 **Expected Output:** 5
 
-**Screenshot:** `count-employees.png`
+**Output:**
 
 ![COUNT Function](count-employees.png)
 
@@ -29,7 +29,7 @@ FROM Employees;
 
 **Expected Output:** 200000
 
-**Screenshot:** `sum-salary.png`
+**Output:**
 
 ![SUM Function](sum-salary.png)
 
@@ -44,7 +44,7 @@ FROM Employees;
 
 **Expected Output:** 40000
 
-**Screenshot:** `average-salary.png`
+**Output:**
 
 ![AVG Function](average-salary.png)
 
@@ -59,7 +59,7 @@ FROM Employees;
 
 **Expected Output:** 30000
 
-**Screenshot:** `minimum-salary.png`
+**Output:**
 
 ![MIN Function](minimum-salary.png)
 
@@ -74,7 +74,7 @@ FROM Employees;
 
 **Expected Output:** 50000
 
-**Screenshot:** `maximum-salary.png`
+**Output:**
 
 ![MAX Function](maximum-salary.png)
 
