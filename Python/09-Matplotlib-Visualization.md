@@ -94,20 +94,24 @@ A histogram displays the distribution of numerical data.
 ```python
 import matplotlib.pyplot as plt
 
-ages = [22, 25, 23, 30, 28, 25, 24, 32, 29, 26]
+ages = [22, 25, 23, 30, 28, 25, 24, 32, 29, 26,
+        23, 27, 31, 25, 28, 24, 30, 26, 29, 22]
 
-plt.hist(ages, bins=5)
+plt.figure(figsize=(8, 5))
 
-plt.title("Age Distribution")
+plt.hist(ages, bins=5, edgecolor="black")
+
+plt.title("Customer Age Distribution")
 plt.xlabel("Age")
-plt.ylabel("Frequency")
+plt.ylabel("Number of Customers")
 
+plt.savefig("customer-age-histogram.png", bbox_inches="tight")
 plt.show()
 ```
 
 **Visualization:**
 
-
+![Customer Age Distribution](customer-age-histogram.png)
 
 ## Summary
 
