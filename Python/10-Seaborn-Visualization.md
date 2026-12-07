@@ -64,15 +64,31 @@ plt.show()
 A count plot displays the number of observations in each category.
 
 ```python
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+data = {
+    "Department": ["IT", "HR", "Sales", "IT", "HR", "Sales"]
+}
+
+df = pd.DataFrame(data)
+
+plt.figure(figsize=(8, 5))
+
 sns.countplot(data=df, x="Department")
 
 plt.title("Employee Count by Department")
+plt.xlabel("Department")
+plt.ylabel("Number of Employees")
+
+plt.savefig("seaborn-count-plot.png", bbox_inches="tight")
 plt.show()
 ```
 
 **Visualization:**
 
-Number of employees in each department.
+![Employee Count by Department](seaborn-count-plot.png)
 
 ## 5. Box Plot
 
