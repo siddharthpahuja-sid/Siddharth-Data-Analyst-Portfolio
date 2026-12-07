@@ -16,7 +16,7 @@ FROM Employees;
 
 **Output:**
 
-![COUNT Function](count-employees.png.png)
+![COUNT Function](count-employees.png)
 
 ## 2. SUM() Function
 
