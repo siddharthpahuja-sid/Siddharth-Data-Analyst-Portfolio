@@ -55,13 +55,9 @@ SELECT * FROM Employees;
 
 **Output:**
 
-| EmployeeID | EmployeeName | Department | Salary |
-|---|---|---|---:|
-| 1 | Rahul | IT | 40000 |
-| 2 | Amit | HR | 30000 |
-| 3 | Priya | Sales | 35000 |
-| 4 | Neha | IT | 50000 |
-| 5 | Karan | Sales | 45000 |
+## Output
+
+![SQL Basics Output](sql-basics-output.png)
 
 ## 6. Selecting Specific Columns
 
