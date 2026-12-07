@@ -81,11 +81,7 @@ FROM Employees;
 
 **Output:**
 
-| Department |
-|---|
-| IT |
-| HR |
-| Sales |
+![Distinct Departments](distinct-departments.png)
 
 DISTINCT returns unique values and removes duplicates from the result.
 
