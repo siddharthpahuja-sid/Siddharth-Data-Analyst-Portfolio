@@ -53,7 +53,7 @@ plt.show()
 
 **Visualization:**
 
-A line chart showing monthly sales trends.
+![Monthly Sales Line Chart](monthly-sales-line-chart.png)
 
 ## 4. Pie Chart
 
