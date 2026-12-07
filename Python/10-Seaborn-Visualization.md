@@ -126,17 +126,32 @@ plt.show()
 A heatmap displays relationships between numerical variables using colors.
 
 ```python
-correlation = df[["Salary", "Age"]].corr()
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
 
-sns.heatmap(correlation, annot=True, cmap="coolwarm")
+data = {
+    "Department": ["IT", "HR", "Sales", "IT", "HR", "Sales"],
+    "Salary": [40000, 30000, 35000, 50000, 32000, 45000]
+}
 
-plt.title("Correlation Heatmap")
+df = pd.DataFrame(data)
+
+plt.figure(figsize=(8, 5))
+
+sns.boxplot(data=df, x="Department", y="Salary")
+
+plt.title("Salary Distribution by Department")
+plt.xlabel("Department")
+plt.ylabel("Salary")
+
+plt.savefig("seaborn-box-plot.png", bbox_inches="tight")
 plt.show()
 ```
 
 **Visualization:**
 
-Correlation between salary and age.
+![Salary Distribution by Department](seaborn-box-plot.png)
 
 ## Summary
 
