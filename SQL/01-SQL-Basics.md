@@ -56,7 +56,9 @@ SELECT * FROM Employees;
 **Output:**
 
 ## Output
-![SQL Basics Output](select all record.png)
+
+
+![SQL Basics Output](sql-basics-output.png)
 
 
 ## 6. Selecting Specific Columns
