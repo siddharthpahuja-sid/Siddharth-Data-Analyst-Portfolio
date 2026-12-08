@@ -16,6 +16,8 @@ An interactive Excel dashboard to analyze retail sales performance and customer 
 - Interactive Slicers
 - Data sorting and filtering
 
+[View Project](Retail-Sales-Insights/)
+
 ### 2. HR Analytics Dashboard
 
 An Excel dashboard to analyze employee data and workforce trends.
@@ -27,6 +29,8 @@ An Excel dashboard to analyze employee data and workforce trends.
 - Department-wise analysis
 - Salary analysis
 
+[View Project](HR-Analytics/)
+
 ## Skills Used
 
 - Microsoft Excel
@@ -36,4 +40,3 @@ An Excel dashboard to analyze employee data and workforce trends.
 - Slicers
 - Conditional Formatting
 - Excel Formulas
-
