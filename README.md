@@ -3,7 +3,9 @@
 
 Welcome to my Data Analyst Portfolio!
 
-I am an MCA graduate interested in Data Analytics, data visualization and transforming raw data into meaningful business insights.
+I am an MCA graduate passionate about Data Analytics, data visualization, and transforming raw data into meaningful business insights.
+
+This repository showcases my practical projects and technical skills using Power BI, Python, SQL, and Microsoft Excel.
 
 ## Technical Skills
 
@@ -19,20 +21,25 @@ I am an MCA graduate interested in Data Analytics, data visualization and transf
 - Pandas
 - Matplotlib
 - Seaborn
+- Data Cleaning and Analysis
 
 ### SQL
 - MySQL
-- Joins
-- Group By
+- SQL Basics
+- Filtering and Sorting
 - Aggregate Functions
+- GROUP BY and HAVING
+- SQL Joins
 - Subqueries
+- CASE Statements
 
-### Excel
-- VLOOKUP, HLOOKUP
+### Microsoft Excel
+- VLOOKUP and HLOOKUP
 - IF, SUMIF, COUNTIF
-- Pivot Tables & Charts
+- Pivot Tables and Charts
 - Data Cleaning
 - Conditional Formatting
+- Interactive Dashboards
 
 ### Tableau
 - Data Visualization
@@ -46,16 +53,14 @@ I am an MCA graduate interested in Data Analytics, data visualization and transf
 - [Swiggy Sales Analysis](Power%20BI/Swiggy-Sales-Analysis/)
 
 ### Python
-Coming Soon
+- [Python Portfolio](Python/)
 
 ### SQL
-Coming Soon
+- [SQL Portfolio](SQL/)
 
 ### Excel
-Coming Soon
-
-### Tableau
-Coming Soon
+- [Retail Sales Insights](Excel/Retail-Sales-Insights/)
+- [HR Analytics](Excel/HR-Analytics/)
 
 ## Education
 
@@ -64,7 +69,7 @@ Coming Soon
 
 ## Contact
 
-- LinkedIn: [Linkedin](https://www.linkedin.com/in/siddharth-pahuja-4564972b0/)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/siddharth-pahuja-4564972b0/)
 - Email: Siddharthpahuja56@gmail.com
-- GitHub: This portfolio
-- phone number : 8799632036
+- GitHub: [My GitHub Portfolio](https://github.com/)
+
